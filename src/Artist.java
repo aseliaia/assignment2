@@ -1,4 +1,3 @@
-public class Artist {
     public class Artist {
         private final String name;
         private final String genre;
@@ -49,4 +48,4 @@ public class Artist {
             }
         }
     }
-}
+
